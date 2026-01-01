@@ -1,0 +1,283 @@
+/* ========================================
+   Shop Page Styles
+======================================== */
+
+.shop {
+    padding-top: 80px;
+}
+
+/* Page Header */
+.shop__header {
+    text-align: center;
+    padding: var(--space-16) 0 var(--space-10);
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.shop__title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: var(--space-3);
+}
+
+.shop__subtitle {
+    font-size: var(--text-lg);
+    color: var(--text-muted);
+}
+
+/* Filter Bar */
+.shop__filters {
+    position: sticky;
+    top: 70px;
+    z-index: var(--z-sticky);
+    padding: var(--space-4) 0;
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.filter-bar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+.filter-bar__search {
+    position: relative;
+    flex: 0 0 280px;
+}
+
+.filter-bar__search-icon {
+    position: absolute;
+    left: var(--space-4);
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+}
+
+.filter-bar__input {
+    width: 100%;
+    padding: var(--space-3) var(--space-4) var(--space-3) var(--space-10);
+    font-size: var(--text-sm);
+    color: var(--text-primary);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-full);
+    outline: none;
+    transition: all var(--transition-fast);
+}
+
+.filter-bar__input:focus {
+    border-color: var(--accent-gold);
+}
+
+.filter-bar__clear {
+    position: absolute;
+    right: var(--space-3);
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    color: var(--text-muted);
+    background: var(--bg-card);
+    border: none;
+    border-radius: var(--radius-full);
+    cursor: pointer;
+}
+
+.filter-bar__categories {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    padding: var(--space-1);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+}
+
+.filter-bar__tab {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.filter-bar__tab:hover {
+    color: var(--text-primary);
+}
+
+.filter-bar__tab--active {
+    color: var(--bg-primary);
+    background: var(--accent-gold);
+}
+
+.filter-bar__toggle {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-4);
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    color: var(--text-primary);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+}
+
+.filter-bar__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    margin-left: auto;
+}
+
+.filter-bar__select {
+    padding: var(--space-3) var(--space-10) var(--space-3) var(--space-4);
+    font-size: var(--text-sm);
+    color: var(--text-primary);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23888888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right var(--space-3) center;
+    background-size: 16px;
+}
+
+.filter-bar__count {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+/* Filter Panel (Mobile) */
+.filter-panel {
+    display: none;
+    padding: var(--space-4) 0;
+    border-top: 1px solid var(--border-subtle);
+    margin-top: var(--space-4);
+}
+
+.filter-panel--open {
+    display: block;
+}
+
+.filter-panel__section {
+    margin-bottom: var(--space-4);
+}
+
+.filter-panel__title {
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    margin-bottom: var(--space-3);
+}
+
+.filter-panel__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.filter-panel__option {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.filter-panel__option:hover {
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+}
+
+.filter-panel__option--active {
+    background: var(--accent-gold);
+    color: var(--bg-primary);
+    border-color: var(--accent-gold);
+}
+
+/* Bikes Grid */
+.shop__grid {
+    padding: var(--space-12) 0 var(--space-24);
+}
+
+.bikes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-6);
+}
+
+/* Empty State */
+.shop__empty {
+    text-align: center;
+    padding: var(--space-20) 0;
+}
+
+.shop__empty h3 {
+    font-size: var(--text-2xl);
+    margin-bottom: var(--space-2);
+}
+
+.shop__empty p {
+    color: var(--text-muted);
+    margin-bottom: var(--space-6);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .bikes-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .bikes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-bar__search {
+        flex: 1;
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .filter-bar {
+        gap: var(--space-3);
+    }
+
+    .filter-bar__search {
+        flex: 1 1 100%;
+        order: 1;
+    }
+
+    .filter-bar__toggle {
+        order: 2;
+    }
+
+    .filter-bar__actions {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .bikes-grid {
+        grid-template-columns: 1fr;
+    }
+}

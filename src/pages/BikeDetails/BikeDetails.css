@@ -1,0 +1,410 @@
+/* ========================================
+   Bike Details Page Styles
+======================================== */
+
+.bike-details {
+    padding-top: 80px;
+}
+
+.bike-details__not-found {
+    text-align: center;
+    padding: var(--space-24) 0;
+}
+
+.bike-details__not-found h2 {
+    margin-bottom: var(--space-4);
+}
+
+.bike-details__not-found p {
+    margin-bottom: var(--space-8);
+}
+
+/* Hero Section */
+.bike-details__hero {
+    position: relative;
+    padding: var(--space-8) 0 var(--space-16);
+    overflow: hidden;
+}
+
+.bike-details__hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--bg-secondary);
+}
+
+.bike-details__hero-glow {
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(212, 168, 83, 0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Breadcrumb */
+.bike-details__breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-8);
+}
+
+.bike-details__breadcrumb a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.bike-details__breadcrumb a:hover {
+    color: var(--accent-gold);
+}
+
+.bike-details__breadcrumb span {
+    color: var(--text-primary);
+}
+
+.bike-details__breadcrumb svg {
+    color: var(--text-muted);
+}
+
+/* Hero Grid */
+.bike-details__hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--space-12);
+    align-items: start;
+}
+
+/* Image Section */
+.bike-details__image-wrapper {
+    position: relative;
+}
+
+.bike-details__image {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-xl);
+}
+
+.bike-details__image-glow {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 100px;
+    background: radial-gradient(ellipse at center, rgba(212, 168, 83, 0.4) 0%, transparent 70%);
+    filter: blur(40px);
+    pointer-events: none;
+}
+
+.bike-details__360 {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--space-6);
+}
+
+/* Info Section */
+.bike-details__info {
+    position: sticky;
+    top: 100px;
+}
+
+.bike-details__meta {
+    display: flex;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+
+.bike-details__category {
+    padding: var(--space-1) var(--space-3);
+    font-size: var(--text-xs);
+    font-weight: var(--font-medium);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    color: var(--accent-gold);
+    background: rgba(212, 168, 83, 0.15);
+    border-radius: var(--radius-full);
+}
+
+.bike-details__origin {
+    padding: var(--space-1) var(--space-3);
+    font-size: var(--text-xs);
+    font-weight: var(--font-medium);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    color: var(--text-secondary);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+}
+
+.bike-details__name {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin-bottom: var(--space-2);
+}
+
+.bike-details__tagline {
+    font-size: var(--text-xl);
+    color: var(--text-muted);
+    margin-bottom: var(--space-8);
+}
+
+/* Price Section */
+.bike-details__price-section {
+    display: flex;
+    gap: var(--space-8);
+    padding: var(--space-6);
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-6);
+}
+
+.bike-details__price,
+.bike-details__emi {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.bike-details__price-label,
+.bike-details__emi-label {
+    font-size: var(--text-xs);
+    font-weight: var(--font-medium);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    color: var(--text-muted);
+}
+
+.bike-details__price-value {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: var(--font-bold);
+    color: var(--accent-gold);
+}
+
+.bike-details__emi-value {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+}
+
+/* Colors */
+.bike-details__colors {
+    margin-bottom: var(--space-8);
+}
+
+.bike-details__colors-label {
+    display: block;
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-3);
+}
+
+.bike-details__colors-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.bike-details__color {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.bike-details__color:hover,
+.bike-details__color:focus {
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+}
+
+/* Actions */
+.bike-details__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+.bike-details__action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    color: var(--text-secondary);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.bike-details__action-btn:hover {
+    color: var(--accent-gold);
+    border-color: var(--accent-gold);
+}
+
+/* Specs Section */
+.bike-details__section-title {
+    text-align: center;
+    margin-bottom: var(--space-10);
+}
+
+.bike-details__specs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-6);
+}
+
+.spec-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-6);
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-base);
+}
+
+.spec-card:hover {
+    border-color: var(--border-gold);
+    transform: translateY(-4px);
+}
+
+.spec-card__icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    color: var(--accent-gold);
+    background: rgba(212, 168, 83, 0.1);
+    border-radius: var(--radius-md);
+}
+
+.spec-card__label {
+    display: block;
+    font-size: var(--text-xs);
+    font-weight: var(--font-medium);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    color: var(--text-muted);
+    margin-bottom: var(--space-1);
+}
+
+.spec-card__value {
+    font-family: var(--font-heading);
+    font-size: var(--text-lg);
+    font-weight: var(--font-bold);
+    color: var(--text-primary);
+}
+
+/* Features Section */
+.bike-details__features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-5);
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+}
+
+.feature-item__icon {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    color: var(--accent-gold);
+    background: rgba(212, 168, 83, 0.1);
+    border-radius: var(--radius-full);
+}
+
+.feature-item__text {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+/* CTA Section */
+.bike-details__cta {
+    text-align: center;
+    background: radial-gradient(ellipse at center, rgba(212, 168, 83, 0.1) 0%, transparent 60%);
+}
+
+.bike-details__cta-content h2 {
+    margin-bottom: var(--space-3);
+}
+
+.bike-details__cta-content p {
+    font-size: var(--text-lg);
+    color: var(--text-muted);
+    margin-bottom: var(--space-8);
+}
+
+.bike-details__cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .bike-details__specs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .bike-details__hero-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-8);
+    }
+
+    .bike-details__info {
+        position: static;
+    }
+
+    .bike-details__features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .bike-details__price-section {
+        flex-direction: column;
+        gap: var(--space-4);
+    }
+
+    .bike-details__specs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bike-details__features-grid {
+        grid-template-columns: 1fr;
+    }
+}
